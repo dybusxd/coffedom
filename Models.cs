@@ -79,7 +79,7 @@ namespace CoffeeDomTerminal
 
         public Drink Find(string code) => Drinks.FirstOrDefault(d => d.Code == code?.Trim());
     }
-
+ 
     public class Order
     {
         public List<OrderItem> Items { get; } = new List<OrderItem>();
